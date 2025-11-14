@@ -1,0 +1,24 @@
+2025-04-07 22:26:27|149.154.161.250|Unknown browser|TelegramBot (like TwitterBot)
+2025-04-07 22:59:48|149.154.161.219|Unknown browser|TelegramBot (like TwitterBot)
+2025-04-09 06:19:27|46.252.102.20|Suspicious ISP: Unknown|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+2025-04-09 06:20:35|46.252.102.20|Suspicious ISP: Unknown|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
+2025-04-09 06:57:27|46.252.102.20|Suspicious ISP: Unknown|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+2025-04-09 08:23:56|89.206.30.58|Suspicious ISP: Unknown|Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:137.0) Gecko/20100101 Firefox/137.0
+2025-04-09 11:21:25|46.252.102.20|Suspicious ISP: Unknown|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
+2025-04-09 11:21:55|98.159.234.120|Suspicious ISP: Unknown|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
+2025-04-09 11:22:17|163.5.169.64|Suspicious ISP: Unknown|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+2025-04-09 11:23:25|69.222.67.70|Suspicious ISP: Unknown|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+2025-04-09 11:24:15|69.222.67.70|Suspicious ISP: Unknown|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+2025-04-09 11:46:58|20.36.19.251|Flagged: is_data_center|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+2025-04-09 11:49:42|13.67.210.112|Flagged: is_data_center|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+2025-04-09 11:49:44|72.153.231.4|Blocked IP or ISP|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+2025-04-09 11:52:23|13.93.232.132|Flagged: is_data_center|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+2025-04-09 11:52:24|72.152.84.33|Blocked IP or ISP|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+2025-04-09 14:02:38|98.159.233.39|Flagged: is_vpn|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+2025-04-09 14:06:05|13.67.210.112|Flagged: is_data_center|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+2025-04-09 14:06:06|135.232.20.45|Flagged: is_data_center|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+2025-04-11 12:50:37|149.154.161.216|Flagged: is_data_center|TelegramBot (like TwitterBot)
+2025-04-11 12:56:21|194.5.48.199|Flagged: is_vpn|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+2025-04-13 10:15:07|98.159.234.205|Flagged: is_vpn|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
+2025-04-13 11:02:01|98.159.234.205|Flagged: is_vpn|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+2025-04-16 03:13:13|2a09:bac5:d5c8:263c::3cf:7|Suspicious ISP: Unknown|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36

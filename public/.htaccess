@@ -1,0 +1,6 @@
+
+RewriteEngine on
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-SSL} !on
+RewriteCond %{HTTP_HOST} ^www\.athena\-logistics\.com$
+RewriteRule ^/?$ "https\:\/\/athena\-logistics\.com\/" [R=301,L]

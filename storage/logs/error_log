@@ -1,0 +1,105 @@
+[21-Jul-2025 06:00:35 UTC] PHP Warning:  Undefined variable $strBody in /home3/athena/public_html/sendemail.php on line 34
+[21-Jul-2025 06:00:35 UTC] PHP Warning:  Undefined variable $strBody in /home3/athena/public_html/sendemail.php on line 44
+[21-Jul-2025 06:00:35 UTC] PHP Warning:  Undefined variable $strBody in /home3/athena/public_html/sendemail.php on line 60
+[21-Jul-2025 06:01:58 UTC] PHP Warning:  Undefined variable $strBody in /home3/athena/public_html/sendemail.php on line 49
+[21-Jul-2025 06:01:58 UTC] PHP Warning:  Undefined variable $strBody in /home3/athena/public_html/sendemail.php on line 65
+[21-Jul-2025 06:09:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_runtime() in /home3/athena/public_html/PHPMailer-master/class.phpmailer.php:2689
+Stack trace:
+#0 /home3/athena/public_html/PHPMailer-master/class.phpmailer.php(2660): PHPMailer->encodeFile('/tmp/phpAxYB0a', 'base64')
+#1 /home3/athena/public_html/PHPMailer-master/class.phpmailer.php(2250): PHPMailer->attachAll('attachment', 'b1_8972be5cbcfe...')
+#2 /home3/athena/public_html/PHPMailer-master/class.phpmailer.php(1275): PHPMailer->createBody()
+#3 /home3/athena/public_html/PHPMailer-master/class.phpmailer.php(1210): PHPMailer->preSend()
+#4 /home3/athena/public_html/sendemail.php(70): PHPMailer->send()
+#5 /home3/athena/public_html/sendemail.php(39): SendEmail('Following are d...')
+#6 {main}
+  thrown in /home3/athena/public_html/PHPMailer-master/class.phpmailer.php on line 2689
+[21-Jul-2025 06:17:13 UTC] PHP Warning:  require(path/to/PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home3/athena/public_html/sendemail.php on line 5
+[21-Jul-2025 06:17:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'path/to/PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/sendemail.php:5
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/sendemail.php on line 5
+[29-Jul-2025 21:08:56 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[29-Jul-2025 21:08:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[29-Jul-2025 21:08:59 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[29-Jul-2025 21:08:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[07-Aug-2025 18:05:15 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[07-Aug-2025 18:05:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[07-Aug-2025 18:05:15 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[07-Aug-2025 18:05:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[07-Aug-2025 19:59:16 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[07-Aug-2025 19:59:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[08-Aug-2025 09:29:21 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[08-Aug-2025 09:29:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[08-Aug-2025 16:14:12 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[08-Aug-2025 16:14:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[09-Aug-2025 06:47:16 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[09-Aug-2025 06:47:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[11-Aug-2025 23:18:10 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[11-Aug-2025 23:18:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 00:28:10 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 00:28:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 00:54:29 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 00:54:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 07:07:09 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 07:07:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 08:10:24 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 08:10:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 21:23:23 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 21:23:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 21:25:41 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 21:25:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 22:29:54 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[12-Aug-2025 22:29:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
+[13-Aug-2025 00:56:26 UTC] PHP Warning:  require(PHPMailer-master/PHPMailerAutoload.php): Failed to open stream: No such file or directory in /home3/athena/public_html/test.php on line 3
+[13-Aug-2025 00:56:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer-master/PHPMailerAutoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/athena/public_html/test.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/athena/public_html/test.php on line 3
